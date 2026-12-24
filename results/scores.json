@@ -1,0 +1,39 @@
+{
+ "answerable": 23,
+ "answered_correctly": 17,
+ "out_of_scope": 10,
+ "out_of_scope_declined": 10,
+ "wrong_answers_given": 0,
+ "mistakes": [
+  {
+   "question": "Tell me how much we sold in Italy",
+   "expected": "revenue",
+   "got": "I don't know what \u201ctell\u201d means here."
+  },
+  {
+   "question": "How many invoices did we send in June?",
+   "expected": "order_count",
+   "got": "I don't know what \u201csend\u201d means here."
+  },
+  {
+   "question": "What sells best in Germany?",
+   "expected": "top_products_units",
+   "got": "I don't know what \u201csells\u201d means here."
+  },
+  {
+   "question": "Rank the countries by sales",
+   "expected": "revenue_by_country",
+   "got": "I don't know what \u201crank\u201d means here."
+  },
+  {
+   "question": "Is revenue growing over the months?",
+   "expected": "revenue_by_month",
+   "got": "I don't know what \u201cgrowing\u201d means here."
+  },
+  {
+   "question": "When do customers usually order?",
+   "expected": "busiest_hours",
+   "got": "I don't know what \u201cusually\u201d means here."
+  }
+ ]
+}
